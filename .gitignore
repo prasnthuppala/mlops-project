@@ -11,6 +11,7 @@ data/
 
 .venv
 venv
+ml-env
 .idea
 **/artifacts/
 **/models/
