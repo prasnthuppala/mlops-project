@@ -8,13 +8,14 @@ data/
 *.parquet
 *.html
 *.csv
-
+*.pk1
 .venv
 venv
 ml-env
 .idea
 **/artifacts/
 **/models/
+**/mlruns/
 
 __pycache__/
 **.env
